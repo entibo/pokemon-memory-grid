@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 
 <head>
   <meta charset="UTF-8" />
@@ -113,8 +113,6 @@
   /* Gadget */
 
   .content {
-    width: min-content;
-    display: grid;
     background: #e7e7e7;
     outline: 1px solid var(--border);
     border-radius: 24px;
@@ -170,11 +168,11 @@
   }
   /* Checkerboard pattern */
   .pokemon:is(
-      :nth-child(8n + 1),
-      :nth-child(8n + 3),
-      :nth-child(8n + 6),
-      :nth-child(8n + 8)
-    ) {
+    :nth-child(8n + 1),
+    :nth-child(8n + 3),
+    :nth-child(8n + 6),
+    :nth-child(8n + 8)
+  ) {
     background-color: #f8f8f8;
   }
   .pokemon:active {
